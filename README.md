@@ -25,4 +25,4 @@ Deepening my backend engineering fundamentals with Django.
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/youssef-elsafty)
+[Portfolio](https://youssef-elsafty.vercel.app) · [LinkedIn](https://www.linkedin.com/in/youssef-elsafty)
