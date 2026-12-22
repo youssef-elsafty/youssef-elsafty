@@ -10,7 +10,7 @@ Teaching Assistant at May University in Cairo.
 | Project | What it does | My part |
 |---|---|---|
 | [Smart Parking System](https://github.com/youssef-elsafty/smart-parking-system) | License plate recognition (YOLO + OCR) that controls a parking gate through an ESP32 | Backend, admin dashboard, database, AI and hardware integration (graduation project) |
-| [GigaScope](https://github.com/youssef-elsafty/GigaScope) | Serves NASA deep-zoom imagery to an OpenSeadragon viewer | Django REST backend (NASA Space Apps 2025) |
+| [GigaScope](https://github.com/youssef-elsafty/GigaScope) | Zoom into huge space images in the browser. [Live demo](https://youssef-elsafty.github.io/GigaScope/) | Django REST backend (NASA Space Apps 2025) |
 | [CRM](https://github.com/youssef-elsafty/CRM) | Client records, authentication and a dashboard | Built in Django as freelance work (2024) |
 
 ### Tools
